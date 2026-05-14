@@ -3,10 +3,8 @@
 # ⚡ GOMU GOMU
 ### Creative Agency • Digital Innovation • Brand Storytelling
 
-<img src="https://img.shields.io/badge/Creative-Studio-black?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Design-Agency-orange?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Branding-Digital-blue?style=for-the-badge" />
-
+<img src="https://res.cloudinary.com/duyzjopfy/image/upload/v1778752191/Screenshot_2026-05-14_151749gg_emxxok.png" />
+<img src="https://res.cloudinary.com/duyzjopfy/image/upload/v1778752191/Screenshot_2026-05-14_151826gg_lwzug7.png" />
 <br/>
 
 > “We don’t follow trends; we create movements.”
